@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="I build creative products with AI. First idea: glasses that tell blind people what is around them.">
+  <style>
+    text { font-family: "Liberation Sans", Arial, Helvetica, sans-serif; }
+    .w { animation: p 3s ease-in-out infinite; }
+    .b { animation-delay: .4s; } .c { animation-delay: .8s; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .w { animation: none; } }
+  </style>
+  <rect width="1280" height="320" rx="16" fill="#0f1c20"/>
+  <text x="56" y="128" font-size="58" font-weight="700" fill="#fff">I build creative</text>
+  <text x="56" y="196" font-size="58" font-weight="700" fill="#fff">products with AI.</text>
+  <text x="56" y="256" font-size="27" fill="#a9bfc3">First idea: <tspan font-weight="700" fill="#fbc02d">glasses that say what is around you.</tspan></text>
+  <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M770 126 H888 Q900 126 898 140 L892 180 Q887 206 860 206 H806 Q780 206 775 180 L768 140 Q766 126 780 126 Z"/>
+    <path d="M948 126 H1066 Q1078 126 1076 140 L1070 180 Q1065 206 1038 206 H984 Q958 206 953 180 L946 140 Q944 126 958 126 Z"/>
+    <path d="M897 150 Q922 132 948 150"/>
+    <path d="M768 136 L738 126"/>
+    <path d="M1077 136 L1107 126"/>
+  </g>
+  <circle cx="1107" cy="126" r="9" fill="#fbc02d"/>
+  <g fill="none" stroke="#fbc02d" stroke-width="7" stroke-linecap="round">
+    <path class="w" d="M1134 104 Q1148 126 1134 148"/>
+    <path class="w b" d="M1160 86 Q1186 126 1160 166"/>
+    <path class="w c" d="M1186 68 Q1224 126 1186 184"/>
+  </g>
+</svg>
