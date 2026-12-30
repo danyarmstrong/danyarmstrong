@@ -1,11 +1,15 @@
 ![I build creative products with AI. First idea: glasses that say what is around you.](assets/header.svg)
 
-Hi, I'm Web3-Master. I turn ideas into interesting and creative products and services with AI.
-This page follows them from the first sketch on.
+Hi, I'm Dany. I build creative products and services with AI, starting with problems people face
+every day.
+
+My first idea is a pair of glasses that tells blind people what is around them, without internet.
+Before this, I spent nearly three years finding security bugs in blockchain protocols. I bring the same
+care to what I build now: test it, and say openly what doesn't work yet.
 
 ## 👓 Idea 1: AI glasses for blind people
 
-[![A man wearing camera glasses and holding a white cane. Text: Press once. Hear where things are. AI glasses for blind people. No internet. No cloud.](https://github.com/web3-master/ai-glasses-for-blind/raw/main/assets/banner.jpg)](https://github.com/web3-master/ai-glasses-for-blind)
+[![A man wearing camera glasses and holding a white cane. Text: Press once. Hear where things are. AI glasses for blind people. No internet. No cloud.](https://github.com/danyarmstrong/ai-glasses-for-blind/raw/main/assets/banner.jpg)](https://github.com/danyarmstrong/ai-glasses-for-blind)
 
 A white cane finds the next step, but it can't describe the room. These glasses are meant to:
 one button on the frame, one short spoken answer, and everything runs on the device.
@@ -19,7 +23,7 @@ one button on the frame, one short spoken answer, and everything runs on the dev
 **Status:** the software works on a PC in simulation. Next comes the first wearable prototype on
 a Raspberry Pi 5, then a trial with blind participants.
 
-**[▶ Watch the demo and explore the project](https://github.com/web3-master/ai-glasses-for-blind#readme)**
+**[▶ Watch the demo and explore the project](https://github.com/danyarmstrong/ai-glasses-for-blind#readme)**
 
 ## 💡 Next ideas
 
